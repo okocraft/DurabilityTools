@@ -1,0 +1,15 @@
+[versions]
+paper = "26.3.build.273-stable"
+placeholderapi = "2.12.3"
+vaultapi = "1.7.1"
+
+# gradle plugins
+gradle-plugins = "2.0.0-beta.3"
+
+[libraries]
+platform-paper = { module = "io.papermc.paper:paper-api", version.ref = "paper" }
+vaultapi = { module = "com.github.MilkBowl:VaultAPI", version.ref = "vaultapi" }
+placeholderapi = { module = "me.clip:placeholderapi", version.ref = "placeholderapi" }
+
+[plugins]
+paperPlugin = { id = "dev.siroshun.gradle.plugins.paper-plugin", version.ref = "gradle-plugins" }
